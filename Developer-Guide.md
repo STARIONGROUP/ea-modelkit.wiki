@@ -10,4 +10,4 @@ To be able to debug and have the plugin registered, follow these steps:
 
 
 ## Setup for JetBrains Rider
-To be able to develop using Rider, it's required to use the Visual Studio MSBuild version. To do it, go to File > Settings > Toolset and Build and specify the MSBuild Version of Visual Studio
+Using Rider, it's possible that some having some trouble to build and debug the solution. If so, it may be preferable to use the Visual Studio MSBuild in the loop. To do it, go to File > Settings > Toolset and Build and specify the MSBuild Version of Visual Studio
